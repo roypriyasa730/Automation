@@ -17,6 +17,9 @@ public class AlllinksForSearching {
 		Thread.sleep(2000);
 		driver.findElement(By.xpath("//span[@role='button']")).click();
 		List<WebElement> allLinks = driver.findElements(By.xpath("//a"));
+		for (WebElement link : allLinks) {
+			System.out.println(link.getText());
+		}
 		driver.quit();
 	}
 
