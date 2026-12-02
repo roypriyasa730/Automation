@@ -33,7 +33,7 @@ public class Baseclass {
 
         driver.manage().window().maximize();
 
-        driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
+        driver.manage().timeouts().implicitlyWait((Duration) Duration.ofSeconds(10));
 
         String url = f.readDataFromProperty("Url");
 
