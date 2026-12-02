@@ -56,6 +56,7 @@ public class Baseclass {
         driver.findElement(By.xpath("//div[text()='Login ']")).click();
 
         Reporter.log("logged in to actitime successfully", true);
+
     }
 
     @AfterMethod
