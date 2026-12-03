@@ -37,8 +37,9 @@ public class updateoustomer {
 	public void vrifyCoustomer() {
 		Reporter.log("Coustomer Vrify successfully", true);
 	}
-	@Test ()
-	public void (){
+
+	@Test()
+	public void logMessage() {
 		Reporter.log(null);
 	}
 
