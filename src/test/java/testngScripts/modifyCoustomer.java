@@ -7,29 +7,31 @@ import org.testng.Reporter;
 import org.testng.annotations.Test;
 
 public class modifyCoustomer {
-	@Test(priority=5,dependsOnMethods="deleteCoustomer")
+	@Test(priority = 5, dependsOnMethods = "deleteCoustomer")
 	public void createCoustomer() {
 
-		Reporter.log("Coustomer Create successfully",true);
+		Reporter.log("Coustomer Create successfully", true);
 	}
 
-	@Test(priority=4,groups="Regresstion")
+	@Test(priority = 4, groups = "Regresstion")
 	public void deleteCoustomer() {
 		AssertJUnit.fail();
-		Reporter.log("Coustomer Deleted successfully",true);
+		Reporter.log("Coustomer Deleted successfully", true);
 	}
-	@Test(priority=3)
+
+	@Test(priority = 3)
 	public void addcreateCoustomer() {
-		Reporter.log("Coustomer Add successfully",true);
+		Reporter.log("Coustomer Add successfully", true);
 	}
-	@Test(priority=0,invocationCount=5)
+
+	@Test(priority = 0, invocationCount = 5)
 	public void updateCoustomer() {
-		Reporter.log("Coustomer Update successfully",true);
+		Reporter.log("Coustomer Update successfully", true);
 	}
-	
-	@Test(priority=2)
+
+	@Test(priority = 2)
 	public void vrifyCoustomer() {
-		Reporter.log("Coustomer Vrify successfully",true);
+		Reporter.log("Coustomer Vrify successfully", true);
 	}
 
 }
