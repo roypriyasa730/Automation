@@ -30,6 +30,7 @@ public class FileDownloadpopup {
 		Thread.sleep(5000);
 
 		driver.quit();
+
 	}
 
 }
