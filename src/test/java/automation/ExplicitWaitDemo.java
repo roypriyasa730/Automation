@@ -15,7 +15,9 @@ public class ExplicitWaitDemo {
 		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
 		System.out.println("Title: " + driver.getTitle());
 
+		driver.manage().timeouts().pageLoadTimeout(Duration.ofSeconds(10));
+		System.out.println("Page Title: " + driver.getTitle());
+
 		driver.quit();
 	}
-
 }
