@@ -19,5 +19,6 @@ public class eightComponents {
 
         String title = driver.getTitle();
         assertEquals("Web form", title);
+        driver.quit();
     }
 }
