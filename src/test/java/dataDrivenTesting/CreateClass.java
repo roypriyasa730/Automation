@@ -29,9 +29,9 @@ public class CreateClass {
 		String desc = m1.readDataFromExcel("sheet1", 2, 2);
 		driver.findElement(By.xpath("//textarea[@placeholder='Enter Customer Description']")).sendKeys(desc);
 		driver.findElement(By.xpath("//div[text()='Create Customer']")).click();
+		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
 		Thread.sleep(3000);
 		driver.quit();
-		driver.close();
 	}
 
 }
