@@ -44,7 +44,6 @@ public class FirstScript {
 
         Thread.sleep(2000);
 
-        // Step 12: Navigate forward
         driver.navigate().forward();
 
         // Step 13: Refresh page
