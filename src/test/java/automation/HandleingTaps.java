@@ -16,10 +16,10 @@ public class HandleingTaps {
 		d.get("https://demoapps.qspiders.com/ui?scenario=1");
 
 		d.findElement(By.xpath("//section[text()='Popups']")).click();
-
 		d.findElement(By.xpath("//section[text()='Browser Windows']")).click();
 		d.findElement(By.xpath("//a[text()='New Tab']")).click();
 		d.findElement(By.xpath("//h2[text()='Laptop']/following-sibling::button")).click();
+
 		Set<String> alltapid = d.getWindowHandles();
 		Iterator<String> itr = alltapid.iterator();
 		String ptab = itr.next();
