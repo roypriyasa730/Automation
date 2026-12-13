@@ -16,6 +16,8 @@ public class eightComponents {
         driver.manage().window().maximize();
 
         // 3. Apply Implicit Wait
+        // Implicit wait is used to set a default waiting time for the WebDriver to wait
+        // for elements to appear before throwing an exception.
         driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
 
         // 4. Navigate to URL
